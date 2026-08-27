@@ -1,4 +1,4 @@
-# ⚡ Kinetiq AI Suite
+# Kinetiq AI Suite Overview
 
 > **Plan smarter, research faster, achieve more.**
 
@@ -6,13 +6,13 @@ Kinetiq AI Suite is an all-in-one productivity and intelligence workspace design
 
 ---
 
-## 📌 Project Overview
+## Project Overview
 
 Modern professionals often juggle disconnected tools for task planning, note-taking, AI querying, and schedule tracking. **Kinetiq AI Suite** bridges this gap by unifying intelligent scheduling, synthesized research tools, and real-time AI assistance into a minimalist, high-efficiency dashboard.
 
 ---
 
-## ✨ Features
+## Features
 
 - **📊 Central Dashboard:** Overview of key metrics, daily productivity statistics (completed tasks, research notes count), and high-priority milestones.
 - **📅 Smart Task Planner:** Priority-driven scheduling (`High`, `Medium`, `Low`), time-blocking (deep work, sprint syncs, proposals), and workflow execution tracking.
@@ -23,7 +23,7 @@ Modern professionals often juggle disconnected tools for task planning, note-tak
 
 ---
 
-## 🛠️ Tools & Tech Stack
+## Tools & Tech Stack
 
 ### Frontend & UI
 - **Framework:** [React](https://react.dev/) + [TypeScript](https://www.typescriptlang.org/)
@@ -37,7 +37,7 @@ Modern professionals often juggle disconnected tools for task planning, note-tak
 
 ---
 
-## 🚀 Setup & Installation Instructions
+## Setup & Installation Instructions
 
 Follow these steps to run Kinetiq AI Suite locally:
 
@@ -49,3 +49,11 @@ Follow these steps to run Kinetiq AI Suite locally:
 ```bash
 git clone [https://github.com/your-username/kinetiq-ai-suite.git](https://github.com/your-username/kinetiq-ai-suite.git)
 cd kinetiq-ai-suite
+npm install
+# or
+yarn install
+# or
+bun install
+VITE_APP_TITLE="Kinetiq AI Suite"
+# Add your LLM / backend API keys if applicable:
+# VITE_AI_API_KEY=your_api_key_here
