@@ -65,9 +65,7 @@ Modern professionals often juggle disconnected tools for task planning, note-tak
 ---
 
 ## Team & Contributors
-Glenrose Cindi — Lead Developer, Designer & Creator (Solo)
-
-Conceptualization, UI/UX Design, Architecture, AI Prompt Engineering, and Full-Stack Implementation.
+Glenrose Cindi — Lead Developer, Designer & Creator
 
 Team & Contributors
 Glenrose Cindi — Lead Developer, Designer & Creator (Solo)
