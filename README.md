@@ -35,7 +35,7 @@ Modern professionals often juggle disconnected tools for task planning, note-tak
 - **Platform:** [Lovable.dev](https://lovable.dev/)
 - **Hosting:** [Lovable App Hosting / Vercel](https://kinetiq-ai-suite.lovable.app)---
 
-## 🚀 Getting Started & Setup Instructions
+## Getting Started & Setup Instructions
 
 ### 1. Registration & Account Setup
 1. Open the live platform at **[kinetiq-ai-suite.lovable.app](https://kinetiq-ai-suite.lovable.app)**.
@@ -64,29 +64,11 @@ Modern professionals often juggle disconnected tools for task planning, note-tak
 
 ---
 
-## 📂 Project Structure
+## Team & Contributors
+Glenrose Cindi — Lead Developer, Designer & Creator (Solo)
 
-```text
-kinetiq-ai-suite/
-├── public/                  # Static assets and icons
-├── src/
-│   ├── components/          # Reusable UI elements (Buttons, Cards, Inputs)
-│   │   ├── dashboard/       # Dashboard widgets, stats & schedule cards
-│   │   ├── planner/         # Task board, timeline & priority badges
-│   │   ├── research/        # Research note cards, summarizer components
-│   │   └── chat/            # AI Chat interface & message stream
-│   ├── hooks/               # Custom React hooks
-│   ├── pages/               # Route components
-│   │   ├── Dashboard.tsx    # Main overview page (01)
-│   │   ├── Planner.tsx      # Task Planner (02)
-│   │   ├── Research.tsx     # Research Assistant (03)
-│   │   ├── Chat.tsx         # AI Chatbot (04)
-│   │   └── Settings.tsx     # User & workspace configuration (S)
-│   ├── services/            # AI API integration and backend services
-│   ├── styles/              # Global Tailwind CSS and theme definitions
-│   └── App.tsx              # Root router & layout configuration
-├── package.json             # Dependencies and build scripts
-└── README.md                # Project documentation
+Conceptualization, UI/UX Design, Architecture, AI Prompt Engineering, and Full-Stack Implementation.
+
 
 ---
 
