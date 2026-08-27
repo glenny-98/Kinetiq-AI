@@ -69,9 +69,6 @@ Glenrose Cindi — Lead Developer, Designer & Creator (Solo)
 
 Conceptualization, UI/UX Design, Architecture, AI Prompt Engineering, and Full-Stack Implementation.
 
-
----
-
 Team & Contributors
 Glenrose Cindi — Lead Developer, Designer & Creator (Solo)
 
